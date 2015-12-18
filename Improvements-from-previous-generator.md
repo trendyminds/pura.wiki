@@ -82,7 +82,7 @@ With the new globbed version:
 ```
 
 ## Ignored `_tmp/` directory in app folder
-The biggest source of merge conflicts is from the `_tmp/` directory that contains the compiled styles and scripts for the `app/` version of the site. This directory is now ignored by Git so we should have far fewer merge conflicts. The caveat is that we'll need to run `gulp` and `gulp watch` when new style and script changes occur so our local `_tmp/` folders match each others.
+~~The biggest source of merge conflicts is from the `_tmp/` directory that contains the compiled styles and scripts for the `app/` version of the site. This directory is now ignored by Git so we should have far fewer merge conflicts. The caveat is that we'll need to run `gulp` and `gulp watch` when new style and script changes occur so our local `_tmp/` folders match each others.~~ Unfortunately, this has poor side effects and is now being re-tracked by Git. Merging someone's branch into yours without a build could cause the styles to be broken in the `dist/` directory. Also, changing between your own branches requires `gulp` to be ran so the proper CSS and JS is utilized.
 
 ## Removed Bower in favor of NPM
 A [major shift away from Bower](https://gofore.com/ohjelmistokehitys/stop-using-bower/) has been happening for a while now. Many developers are favoring NPM because it's tedious to maintain OSS on both Bower and NPM and Bower doesn't support nested dependencies.
