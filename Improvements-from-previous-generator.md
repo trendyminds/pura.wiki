@@ -25,7 +25,8 @@ var config = {
 This is one of the most exciting parts of the new generator. It's very tedious to create a spritesheet and map all the coordinates correctly in the CSS. Now to add to the spritesheet you simply do the following:
 
 1. Drop an SVG file in assets/images/icons/
-2. Use `<div class="icon-img icon-img--FILENAME"></div>`
+2. Use `<div class="icon icon--FILENAME"></div>` or...
+2. Use `@mixin icon--FILENAME` on a `:before` or `:after` pseudo selector
 
 An SVG sprite will be created for you as well as the PNG fallback for browsers without SVG support.
 
@@ -36,9 +37,9 @@ Using [SVGInjector](https://github.com/iconic/SVGInjector), we can easily use Ja
 <!--
   Use our normal, spritesheet classes for fallbacks when JS is disabled or too slow
 -->
-<div class="icon-img icon-img--tie">
+<div class="icon icon--tie">
   <!--
-    Use [data-svg] and [data-src] to inject the tie.svg in between our .icon-img div.
+    Use [data-svg] and [data-src] to inject the tie.svg in between our .icon div.
   -->
   <div data-src="/assets/images/icons/tie.svg" data-svg></div>
 </div>
@@ -48,7 +49,7 @@ Now that our SVG is inline, we can use CSS to style it.
 
 ```css
 // Set all the .stripe paths in the tie.svg to green
-.icon-img--tie path.stripe {
+.icon--tie path.stripe {
   fill: green;
 }
 ```
