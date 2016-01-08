@@ -100,7 +100,7 @@ Sometimes, there are scripts that need to be in the `<head>` so placing a requir
 
 ```sh
 # Install your package and use --save for front-end packages
-$ npm install picturefill --save
+$ npm i picturefill -S
 
 # Require the package in Vendor.js
 require('picturefill');
