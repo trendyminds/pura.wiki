@@ -12,9 +12,12 @@ In previous generators it was difficult to tell Gulp where your template files l
 
 ```js
 var config = {
-  templateDir: '/',               // Relative to the app directory
+  templateDir: '/', // Relative to the app directory
   templateFiles: '*.html',
-  assetsRelativeToTemplates: './'
+  assetsRelativeToTemplates: './',
+  browserSync: {
+    // options for browsersync
+  }
 };
 ```
 
