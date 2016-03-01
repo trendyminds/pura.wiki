@@ -109,6 +109,13 @@ $ npm i picturefill -S
 require('picturefill');
 ```
 
+## No longer using jQuery in default modules
+Not using jQuery can save [~30kb of JavaScript overhead](https://github.com/trendyminds/project-starter/pull/14#issue-136859377). We'd like to encourage writing more vanilla JavaScript vs. relying on jQuery so much. Doing this could speed up the site quite a bit. 
+
+One hang-up when making this switch is that it's difficult to find non-jQuery ways to write JavaScript. When running into these situations I'd encourage using micro-libraries to get jQuery-like functionality. For example, [delegate-events](https://www.npmjs.com/package/delegate-events) is a small library to give you jQuery-like event delegation. Opt for libraries like this rather than writing your own global functions. They have likely been tested and proven over time for many browsers.
+
+**All that said, do _not_ feel guilty if you decide to use jQuery on a site.** If you find that you're writing twice as much code to avoid jQuery then we're actually creating _more_ overhead. If you feel that you'll need to use it, you can easily add in jQuery by `require`-ing it in your module like normal.
+
 ## Custom Modernizr builds
 A new Modernizr task will now scrub through your CSS and JS styles to determine what tests to bundle for you. This will greatly reduce the amount of JavaScript being used on this plugin.
 
