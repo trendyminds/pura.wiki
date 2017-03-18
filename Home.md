@@ -1,4 +1,4 @@
-An opinionated, but lightweight project starter kit. Powered by ES2015, Node.js, Webpack and more!
+Pura is an opinionated, but lightweight project starter kit. Powered by ES2015, Node.js, Webpack and more!
 
 ## Requirements
 * Node 7.7+ (use [nvm](https://github.com/creationix/nvm) to manage your Node versions!)
